@@ -1,0 +1,143 @@
+﻿<!-- Views/Request/Create.cshtml -->
+@model UserRequest
+<form asp-action="Create" method="post">
+    <div class="form-group">
+        <label asp-for="AppCode"></label>
+        <input asp-for="AppCode" class="form-control" />
+        <span asp-validation-for="AppCode" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="ServiceCode"></label>
+        <input asp-for="ServiceCode" class="form-control" />
+        <span asp-validation-for="ServiceCode" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="ServiceName"></label>
+        <input asp-for="ServiceName" class="form-control" />
+        <span asp-validation-for="ServiceName" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Service"></label>
+        <input asp-for="Service" class="form-control" />
+        <span asp-validation-for="Service" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="RequestId"></label>
+        <input asp-for="RequestId" class="form-control" />
+        <span asp-validation-for="RequestId" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="RequestNumber"></label>
+        <input asp-for="RequestNumber" class="form-control" />
+        <span asp-validation-for="RequestNumber" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="StatusName"></label>
+        <input asp-for="StatusName" class="form-control" />
+        <span asp-validation-for="StatusName" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="MainStatus"></label>
+        <input asp-for="MainStatus" class="form-control" />
+        <span asp-validation-for="MainStatus" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="MainStatusName"></label>
+        <input asp-for="MainStatusName" class="form-control" />
+        <span asp-validation-for="MainStatusName" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="MainStatusColorClass"></label>
+        <input asp-for="MainStatusColorClass" class="form-control" />
+        <span asp-validation-for="MainStatusColorClass" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="DetailsUrl"></label>
+        <input asp-for="DetailsUrl" class="form-control" />
+        <span asp-validation-for="DetailsUrl" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Notes"></label>
+        <textarea asp-for="Notes" class="form-control"></textarea>
+        <span asp-validation-for="Notes" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="RequesterIdentity"></label>
+        <input asp-for="RequesterIdentity" class="form-control" />
+        <span asp-validation-for="RequesterIdentity" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="RequesterIdentityType"></label>
+        <input asp-for="RequesterIdentityType" class="form-control" />
+        <span asp-validation-for="RequesterIdentityType" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="RequesterIdentitySubType"></label>
+        <input asp-for="RequesterIdentitySubType" class="form-control" />
+        <span asp-validation-for="RequesterIdentitySubType" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="CreatedDate"></label>
+        <input asp-for="CreatedDate" class="form-control" type="date" />
+        <span asp-validation-for="CreatedDate" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="DelegationId"></label>
+        <input asp-for="DelegationId" class="form-control" />
+        <span asp-validation-for="DelegationId" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="RequesterName"></label>
+        <input asp-for="RequesterName" class="form-control" />
+        <span asp-validation-for="RequesterName" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="IsLicense"></label>
+        <input asp-for="IsLicense" type="checkbox" />
+        <span asp-validation-for="IsLicense" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="ExpiryDate"></label>
+        <input asp-for="ExpiryDate" class="form-control" type="date" />
+        <span asp-validation-for="ExpiryDate" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="LicenseCode"></label>
+        <input asp-for="LicenseCode" class="form-control" />
+        <span asp-validation-for="LicenseCode" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="ValidToRenew"></label>
+        <input asp-for="ValidToRenew" type="checkbox" />
+        <span asp-validation-for="ValidToRenew" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="RenewLink"></label>
+        <input asp-for="RenewLink" class="form-control" />
+        <span asp-validation-for="RenewLink" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>

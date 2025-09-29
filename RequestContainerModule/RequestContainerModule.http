@@ -1,0 +1,6 @@
+@RequestContainerModule_HostAddress = http://localhost:5138
+
+GET {{RequestContainerModule_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
